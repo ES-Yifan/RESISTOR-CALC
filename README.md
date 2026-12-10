@@ -1,1 +1,1 @@
-![pdf](./Resistor_Calc.py)
+![pdf](./Resistor_Calc.pdf)
